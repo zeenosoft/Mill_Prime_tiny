@@ -14,7 +14,10 @@
     "demo": "node server/main.mjs --demo",
     "serve": "node server/main.mjs",
     "apk": "npx eas-cli build --profile preview --platform android",
-    "ios": "expo run:ios"
+    "ios": "expo run:ios",
+    "setup": "npm ci && npm run web",
+    "local": "npm run web && npm run demo",
+    "local:real": "npm run web && npm run serve"
   },
   "keywords": [],
   "author": "",

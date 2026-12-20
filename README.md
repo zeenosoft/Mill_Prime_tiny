@@ -1,4 +1,35 @@
-# Ledgerly 1.1
+# Mill Prime Tiny
+
+A small alternative of Mill Prime for normal use cases (based on Ledgerly 1.1).
+
+## Run locally (quick)
+
+Needs Node.js 22.14+ only. PostgreSQL is built in, nothing else to install.
+
+**Shortcut (double-click):**
+- Windows: `run-local.bat`
+- Mac/Linux: `./run-local.sh`
+
+It installs packages on the first run, builds the web app and opens http://localhost:3000 with a sample business.
+
+**Or with npm:**
+
+| Command | What it does |
+| --- | --- |
+| `npm run setup` | First time only: install packages and build the web app |
+| `npm run local` | Build and start the demo with sample data |
+| `npm run local:real` | Build and start a real empty business (set `DEVELOPER_PASSWORD` first, 12+ chars, login name `developer`) |
+| `npm run demo` | Start the demo without rebuilding |
+| `npm test` | Run the tests |
+
+Real business on Windows PowerShell: `$env:DEVELOPER_PASSWORD="your-strong-pass"; npm run local:real`
+Mac/Linux: `DEVELOPER_PASSWORD="your-strong-pass" npm run local:real`
+
+Stop with Ctrl+C. Demo data stays in `.demo`, real data in `.local` (both git-ignored).
+
+---
+
+# Ledgerly 1.1 (full guide)
 
 A single-business accounting and inventory app built with Expo SDK 54, React Native, React Native Web, Express and PostgreSQL 17. The web client and Android app use the same API. The Android app includes a standalone sample business. Connect to the API for shared records and real accounts. The app uses Pakistani rupees, Karachi business dates and a calendar fiscal year.
 
