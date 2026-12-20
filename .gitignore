@@ -1,0 +1,11 @@
+node_modules/
+.demo/
+.local/
+.env*
+.expo/
+dist/
+android-bundle/
+android/
+ios/
+*.apk
+.testdata-*/
